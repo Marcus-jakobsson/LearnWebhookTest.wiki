@@ -1,2 +1,2 @@
 Welcome to the LearnWebhookTest wiki!
-hey there!
+hey there! Lets trigger my azure function
